@@ -78,5 +78,155 @@
     "partOfSpeech": "Function word",
     "word": "ein",
     "translation": "inverts the meaning of the immediately following content word"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eta",
+    "translation": "past tense marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ete",
+    "translation": "present tense marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eti",
+    "translation": "future tense marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eto",
+    "translation": "perfect aspect marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðu",
+    "translation": "progressive aspect marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ety",
+    "translation": "habitual aspect marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ema",
+    "translation": "ability mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eme",
+    "translation": "obligation mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "emi",
+    "translation": "probability mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "emo",
+    "translation": "conditional mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewi",
+    "translation": "who"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewa",
+    "translation": "what"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewo",
+    "translation": "where"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewe",
+    "translation": "when"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewu",
+    "translation": "why"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewy",
+    "translation": "how"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "esi",
+    "translation": "and"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "esa",
+    "translation": "but"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eso",
+    "translation": "or"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ese",
+    "translation": "because"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "esu",
+    "translation": "therefore"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "esy",
+    "translation": "if"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eṣi",
+    "translation": "although"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eṣa",
+    "translation": "in order to"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ejo",
+    "translation": "first-person singular pro-argument (I / me)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "etu",
+    "translation": "second-person pro-argument (you)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "elo",
+    "translation": "third-person animate singular pro-argument (he / she / him / her)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eṭa",
+    "translation": "third-person inanimate singular pro-argument (it)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eno",
+    "translation": "first-person plural pro-argument (we / us)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "evu",
+    "translation": "third-person plural pro-argument (they / them)"
   }
 ]
