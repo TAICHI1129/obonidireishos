@@ -7,7 +7,7 @@
   {
     "partOfSpeech": "Content word",
     "word": "abon",
-    "translation": "good / x1 is good"
+    "translation": "being good / x1 is good"
   },
   {
     "partOfSpeech": "Content word",
@@ -63,5 +63,15 @@
     "partOfSpeech": "Content word",
     "word": "atoṣ",
     "translation": "perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "apêrṣ",
+    "translation": "perceiving something / x1 perceives x2"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "aseks",
+    "translation": "being sexual / x1 is sexual"
   }
 ]
