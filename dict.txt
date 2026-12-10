@@ -75,3 +75,9 @@ eri even
 ero again
 eru very
 ery almost
+eha definite article
+ehe indefinite singular article
+ehi indefinite plural article
+ena negative number marker
+eni decimal marker
+enu ordinal marker
