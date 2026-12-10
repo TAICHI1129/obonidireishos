@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sort dict.txt and build dict.json for the Abondireços website."""
+"""Sort dict.txt and build dict.json for the Abondireshos website."""
 
 from pathlib import Path
 import json
@@ -18,18 +18,36 @@ CATEGORY_BY_INITIAL = {
     "y": "Structural word",
 }
 
-ALPHABET = "abcdefghijklmnopqrstuvwxyzṣṭẓþð"
-SORT_ORDER = {char: index for index, char in enumerate(ALPHABET)}
+# Alphabetical order.
+# Circumflex vowels follow their corresponding basic vowels.
+ALPHABET = "aâbcdeêfghiîjklmnoôpqrstuûvwxyŷzṣṭẓþð"
+
+SORT_ORDER = {
+    char: index
+    for index, char in enumerate(ALPHABET)
+}
 
 
 def sort_key(word: str):
-    return tuple(SORT_ORDER[c.lower()] for c in word)
+    """Return a sorting key based on the Abondireshos alphabet."""
+    result = []
+
+    for char in word.lower():
+        if char not in SORT_ORDER:
+            raise ValueError(
+                f"Unsupported character {char!r} in word {word!r}"
+            )
+
+        result.append(SORT_ORDER[char])
+
+    return tuple(result)
 
 
 def main() -> None:
     entries = []
     seen = set()
 
+    # Read dict.txt.
     for line_number, raw_line in enumerate(
         SOURCE.read_text(encoding="utf-8").splitlines(), 1
     ):
@@ -68,6 +86,7 @@ def main() -> None:
             "translation": translation,
         })
 
+    # Sort entries alphabetically.
     entries.sort(key=lambda entry: sort_key(entry["word"]))
 
     # Rewrite dict.txt in alphabetical order.
@@ -79,14 +98,20 @@ def main() -> None:
         encoding="utf-8",
     )
 
-    # Generate sorted dict.json.
+    # Generate dict.json in the same order.
     OUTPUT.write_text(
-        json.dumps(entries, ensure_ascii=False, indent=2) + "\n",
+        json.dumps(
+            entries,
+            ensure_ascii=False,
+            indent=2
+        ) + "\n",
         encoding="utf-8",
     )
 
-    print(f"Sorted {SOURCE.name} and generated {OUTPUT.name} "
-          f"with {len(entries)} entries.")
+    print(
+        f"Sorted {SOURCE.name} and generated {OUTPUT.name} "
+        f"with {len(entries)} entries."
+    )
 
 
 if __name__ == "__main__":
