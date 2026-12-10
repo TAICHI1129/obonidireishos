@@ -73,5 +73,10 @@
     "partOfSpeech": "Content word",
     "word": "aseks",
     "translation": "being sexual / x1 is sexual"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ein",
+    "translation": "inverts the meaning of the immediately following content word"
   }
 ]
