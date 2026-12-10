@@ -1,5 +1,5 @@
 aṣos thing / x1 is a thing
-abon good / x1 is good
+abon being good / x1 is good
 adire producing vocal sounds / x1 produces vocal sounds
 adireiṣos language / x1 is a language
 afelid felid / x1 is a felid
@@ -11,3 +11,5 @@ asenþ perceiving something as odor molecules enter one's nose / x1 perceives x2
 aude perceiving something as sound waves enter one's ear(s) / x1 perceives x2 as sound waves enter x1's ear(s)
 agust perceiving something as substances touch one's tongue / x1 perceives x2 as substances touch x1's tongue
 atoṣ perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin
+apêrṣ perceiving something / x1 perceives x2
+aseks being sexual / x1 is sexual
