@@ -13,7 +13,7 @@ agust perceiving something as substances touch one's tongue / x1 perceives x2 as
 atoṣ perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin
 apêrṣ perceiving something / x1 perceives x2
 aseks being sexual / x1 is sexual
-ein inverts the meaning of the immediately following content word
+ein inverts the meaning of the immediately following content word(In the case of content words representing qualities, the quality is reversed. In the case of content words representing actions, an action in the physically opposite direction is indicated.)
 eta past tense marker
 ete present tense marker
 eti future tense marker
