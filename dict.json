@@ -413,5 +413,60 @@
     "partOfSpeech": "Function word",
     "word": "enu",
     "translation": "ordinal marker"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "iuno",
+    "translation": "one / x1 is one (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "iduo",
+    "translation": "two / x1 is two (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "itre",
+    "translation": "three / x1 is three (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "ikâr",
+    "translation": "four / x1 is four (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "icin",
+    "translation": "five / x1 is five (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "isiþ",
+    "translation": "six / x1 is six (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "isep",
+    "translation": "seven / x1 is seven (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "ioky",
+    "translation": "eight / x1 is eight (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "inin",
+    "translation": "nine / x1 is nine (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "idek",
+    "translation": "ten / x1 is ten (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "izer",
+    "translation": "zero / x1 is zero (in quantity)"
   }
 ]
