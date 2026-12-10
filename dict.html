@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dictionary | Abondireços</title>
+  <style>
+    :root { --blue:#1769aa; --dark:#104b7a; --ink:#17212b; --muted:#64748b; --line:#dbe4ee; --paper:#f5f8fc; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { padding:2rem 1rem; text-align:center; color:white; background:linear-gradient(135deg,var(--dark),var(--blue)); }
+    header h1 { margin:0 0 .3rem; }
+    header a { color:white; }
+    main { width:min(850px,calc(100% - 2rem)); margin:2rem auto; }
+    input { width:100%; padding:.9rem 1rem; border:1px solid var(--line); border-radius:10px; font:inherit; }
+    .meta { color:var(--muted); margin:.8rem 0; }
+    .entry { display:grid; grid-template-columns:minmax(8rem,1fr) 2fr; gap:1rem; padding:1rem; margin:.65rem 0; background:white; border:1px solid var(--line); border-radius:10px; }
+    .word { font-weight:700; color:var(--dark); overflow-wrap:anywhere; }
+    .translation { overflow-wrap:anywhere; }
+    .pos { display:block; color:var(--muted); font-size:.82rem; font-weight:500; }
+    @media(max-width:520px) { .entry { grid-template-columns:1fr; gap:.2rem; } }
+  </style>
+</head>
+<body>
+<header><h1>Abondireços Dictionary</h1><a href="index.html">Home</a> · <a href="grammar.html">Grammar</a></header>
+<main>
+  <label for="search">Search the dictionary</label>
+  <input id="search" type="search" placeholder="Search a word or its English translation…" autocomplete="off">
+  <p class="meta" id="status" aria-live="polite">Loading dictionary…</p>
+  <section id="entries" aria-label="Dictionary entries"></section>
+</main>
+<script>
+const searchInput = document.getElementById("search");
+const entriesElement = document.getElementById("entries");
+const statusElement = document.getElementById("status");
+let dictionary = [];
+
+function render() {
+  const query = searchInput.value.trim().toLocaleLowerCase();
+  const filtered = dictionary.filter(entry =>
+    entry.word.toLocaleLowerCase().includes(query) ||
+    entry.translation.toLocaleLowerCase().includes(query) ||
+    entry.partOfSpeech.toLocaleLowerCase().includes(query)
+  );
+  statusElement.textContent = `${filtered.length} of ${dictionary.length} entries`;
+  entriesElement.replaceChildren();
+  for (const entry of filtered) {
+    const article = document.createElement("article");
+    article.className = "entry";
+    const word = document.createElement("div");
+    word.className = "word";
+    word.textContent = entry.word;
+    const pos = document.createElement("span");
+    pos.className = "pos";
+    pos.textContent = entry.partOfSpeech;
+    word.append(pos);
+    const translation = document.createElement("div");
+    translation.className = "translation";
+    translation.textContent = entry.translation;
+    article.append(word, translation);
+    entriesElement.append(article);
+  }
+  if (filtered.length === 0) {
+    const empty = document.createElement("p");
+    empty.textContent = "No matching entries.";
+    entriesElement.append(empty);
+  }
+}
+
+searchInput.addEventListener("input", render);
+
+fetch("dict.json")
+  .then(response => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  })
+  .then(data => {
+    if (!Array.isArray(data)) throw new Error("The dictionary JSON must be an array.");
+    dictionary = data;
+    render();
+  })
+  .catch(error => {
+    statusElement.textContent = "The dictionary could not be loaded. Please try again later.";
+    console.error(error);
+  });
+</script>
+</body>
+</html>

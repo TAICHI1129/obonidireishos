@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grammar | Abondireços</title>
+  <style>
+    :root { --blue:#1769aa; --dark:#104b7a; --ink:#17212b; --muted:#64748b; --line:#dbe4ee; --paper:#f5f8fc; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--paper); font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { padding:2.4rem 1rem; color:white; background:linear-gradient(135deg,var(--dark),var(--blue)); text-align:center; }
+    header h1 { margin:0; font-size:2.5rem; }
+    header a { color:white; text-decoration:none; opacity:.9; }
+    main { width:min(1000px,calc(100% - 2rem)); margin:2rem auto 4rem; }
+    article { padding:clamp(1rem,3vw,2rem); background:white; border:1px solid var(--line); border-radius:16px; }
+    h2 { margin-top:2.5rem; padding-bottom:.35rem; color:var(--dark); border-bottom:2px solid var(--line); }
+    h3 { margin-top:1.8rem; color:var(--blue); }
+    table { width:100%; border-collapse:collapse; display:block; overflow-x:auto; margin:1rem 0 1.5rem; }
+    th,td { padding:.55rem .75rem; border:1px solid var(--line); text-align:left; }
+    th { background:#edf4fa; }
+    code { padding:.1rem .3rem; background:#eef2f7; border-radius:4px; }
+    .formula { padding:.8rem 1rem; background:#edf4fa; border-left:4px solid var(--blue); overflow-wrap:anywhere; }
+    footer { text-align:center; color:var(--muted); padding:2rem; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Abondireços Grammar</h1>
+  <a href="index.html">Official website</a>
+</header>
+<main><article>
+<h2>Chapter 1. Phonology</h2>
+<h3>1.1. Vowels</h3>
+<table><tr><th>Letter</th><th>IPA</th></tr>
+<tr><td>a</td><td>/a/</td></tr><tr><td>e</td><td>/e/</td></tr><tr><td>i</td><td>/i/</td></tr><tr><td>o</td><td>/o/</td></tr><tr><td>u</td><td>/u/</td></tr><tr><td>y</td><td>/y/</td></tr></table>
+<h3>1.2. Consonants</h3>
+<table><tr><th>Letter</th><th>IPA</th></tr>
+<tr><td>b</td><td>/b/</td></tr><tr><td>c</td><td>/tʃ/</td></tr><tr><td>d</td><td>/d/</td></tr><tr><td>f</td><td>/f/</td></tr><tr><td>g</td><td>/g/</td></tr><tr><td>h</td><td>/h/</td></tr><tr><td>j</td><td>/j/</td></tr><tr><td>k</td><td>/k/</td></tr><tr><td>l</td><td>/l/</td></tr><tr><td>m</td><td>/m/</td></tr><tr><td>n</td><td>/n/</td></tr><tr><td>p</td><td>/p/</td></tr><tr><td>q</td><td>/ʔ/</td></tr><tr><td>r</td><td>/r/</td></tr><tr><td>s</td><td>/s/</td></tr><tr><td>ṣ</td><td>/ʃ/</td></tr><tr><td>t</td><td>/t/</td></tr><tr><td>ṭ</td><td>/ts/</td></tr><tr><td>v</td><td>/v/</td></tr><tr><td>w</td><td>/w/</td></tr><tr><td>x</td><td>/dʒ/</td></tr><tr><td>z</td><td>/z/</td></tr><tr><td>ẓ</td><td>/ʒ/</td></tr><tr><td>þ</td><td>/θ/</td></tr><tr><td>ð</td><td>/ð/</td></tr><tr><td>'</td><td>/x/</td></tr></table>
+<p>The apostrophe (<code>'</code>) is a marker-only consonant. It is exclusively used as a component of grammatical markers and does not function as an ordinary consonant in lexical words. Its phonetic realization is /x/.</p>
+<h3>1.3. Stress</h3><p>Stress is placed on the second-to-last vowel of a word.</p>
+<h3>1.4. Vowel Length</h3><p>A circumflex (ˆ) placed over a vowel indicates a long vowel.</p>
+<table><tr><th>Short vowel</th><th>Long vowel</th></tr><tr><td>a /a/</td><td>â /aː/</td></tr><tr><td>e /e/</td><td>ê /eː/</td></tr><tr><td>i /i/</td><td>î /iː/</td></tr><tr><td>o /o/</td><td>ô /oː/</td></tr><tr><td>u /u/</td><td>û /uː/</td></tr><tr><td>y /y/</td><td>ŷ /yː/</td></tr></table>
+
+<h2>Chapter 2. Morphology</h2>
+<h3>2.1. Basic Sentence Structure</h3>
+<p>Every sentence must follow this structure:</p><p class="formula"><strong>Opening Marker + Predicate + Argument 1 + Argument 2 + Argument 3 + ... + Closing Marker</strong></p>
+<p>Arguments are denoted as <code>xₙ</code>.</p>
+<h3>2.2. Opening Markers</h3>
+<p>An opening marker consists of an apostrophe (<code>'</code>) followed by one or more vowels. The apostrophe is a marker-only consonant and must not be used as an ordinary lexical consonant.</p>
+<table><tr><th>Marker</th><th>Function</th></tr><tr><td>'a</td><td>Declarative</td></tr><tr><td>'e</td><td>Negative</td></tr><tr><td>'i</td><td>Interrogative</td></tr><tr><td>'o</td><td>Imperative</td></tr><tr><td>'u</td><td>Exclamatory</td></tr><tr><td>'y</td><td>Standalone word or vocative</td></tr></table>
+<p>Multiple functions may be combined. When combined, vowels must be arranged in the following order: <code>aeiouy</code>.</p>
+<p>Example: <code>'ei</code>: Negative interrogative.</p>
+<h3>2.3. Closing Marker</h3><p>The closing marker is a single apostrophe (<code>'</code>). Every sentence must end with this marker.</p>
+<h3>2.4. Lexical Categories</h3>
+<table><tr><th>Category</th><th>Initial vowel</th><th>Function</th></tr><tr><td>Content words</td><td>a</td><td>Express lexical meaning</td></tr><tr><td>Function words</td><td>e</td><td>Perform grammatical functions</td></tr><tr><td>Numeral words</td><td>i</td><td>Express numbers and quantities</td></tr><tr><td>Name words</td><td>o</td><td>Represent proper nouns</td></tr><tr><td>Emotive words</td><td>u</td><td>Express emotions</td></tr><tr><td>Structural words</td><td>y</td><td>Represent structural elements</td></tr></table>
+<h3>2.5. Content Words</h3>
+<p>Content words can function as either predicates or arguments. As predicates, they express relationships such as “x1 is x2”. As arguments, they perform noun-like functions. The distinction between these functions is determined by position.</p>
+<p>Content words do not undergo case inflection. They do not have morphological distinctions between nouns, verbs, adjectives, and adverbs.</p>
+<h3>2.6. Function Words</h3>
+<p>Function words perform grammatical functions, including pro-forms and pronouns, conjunctions, prepositions and postpositions, articles, tense and aspect markers, mood markers, numerical markers, and other grammatical markers. All function words begin with <code>e</code>. They are invariable and do not undergo inflection.</p>
+<h3>2.7. Numeral Words</h3>
+<p>Numeral words function as numerical predicates or arguments. The numeral system is decimal (base 10).</p>
+<ul><li>Basic numerals represent 0–9.</li><li>Place-value units of 10 or greater are represented by powers of ten.</li><li>Single-digit numerals do not require place-value units.</li><li>Multiple numerals are combined using the structure “numeral + numeral”.</li></ul>
+<p>Place-value units follow powers of ten: 10¹, 10², 10³, 10⁴, and so on. Zero is represented by an independent basic numeral. Negative numbers and decimals are expressed using function words. Ordinal numbers are formed using function words attached to numerals.</p>
+<h3>2.8. Name Words</h3>
+<p>Name words represent proper nouns and function as arguments. They include personal names, place names, country names, organization names, and other proper nouns. Every name word must begin with <code>o</code>.</p>
+<h4>Adoption of Foreign Proper Nouns</h4>
+<ol><li>Foreign proper nouns generally retain their original spelling.</li><li>Latin letters that do not exist in the language's phonological system may still be used without modification.</li><li>Proper nouns originally written in non-Latin scripts must be transliterated into Latin letters according to the respective language.</li><li>The vowel <code>o</code> must be prefixed to every adopted foreign proper noun.</li><li>The original spelling or transliteration must otherwise be preserved.</li></ol>
+<table><tr><th>Original</th><th>Adopted form</th></tr><tr><td>John</td><td>Ojohn</td></tr><tr><td>Jürgen</td><td>Ojürgen</td></tr><tr><td>Łódź</td><td>Ołódź</td></tr><tr><td>東京</td><td>Otōkyō</td></tr><tr><td>Москва</td><td>Omoskva</td></tr><tr><td>القاهرة</td><td>Oal-Qāhira</td></tr></table>
+<h3>2.9. Emotive Words</h3>
+<ul><li>When the opening marker is <code>'u</code>, an emotive word functions as the predicate.</li><li>In other sentence types, emotive words may appear at any position without affecting sentence structure.</li><li>Repetition of emotive words may express emotional intensity.</li></ul>
+<h3>2.10. Structural Words</h3>
+<p>Structural words represent structural elements corresponding to parentheses and similar devices in other languages. They include opening and closing parentheses, opening and closing quotation marks, opening and closing supplementary expressions, and nested structures. Structural words do not affect sentence syntax and may appear at any position.</p>
+
+<h2>Chapter 3. Syntax</h2>
+<h3>3.1. Basic Word Order</h3><p>The basic word order is PSO (Predicate–Subject–Object).</p>
+<table><tr><th>Element</th><th>Position</th></tr><tr><td>Predicate</td><td>First</td></tr><tr><td>Subject</td><td>Second</td></tr><tr><td>Direct object</td><td>Third</td></tr><tr><td>Indirect object</td><td>Fourth</td></tr><tr><td>Other arguments</td><td>Fifth onward</td></tr></table>
+<p>Grammatical roles are determined by position rather than case inflection.</p>
+<h3>3.2. Mandatory Arguments</h3><p>All arguments required by a predicate must be explicitly stated. Arguments must not be omitted, even when their meanings can be inferred from context.</p>
+<h3>3.3. Modification</h3><p>Modifiers follow the words they modify. When multiple modifiers are used, those closest to the modified word are placed first.</p>
+<h3>3.4. Tense, Aspect, and Mood</h3><p>Tense, aspect, and mood are expressed through function words.</p>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>eta</td><td>Past</td></tr><tr><td>ete</td><td>Present</td></tr><tr><td>eti</td><td>Future</td></tr><tr><td>eto</td><td>Perfect</td></tr><tr><td>etu</td><td>Progressive</td></tr><tr><td>ety</td><td>Habitual</td></tr></table>
+<p><strong>Mood</strong></p>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>ema</td><td>Ability</td></tr><tr><td>eme</td><td>Obligation</td></tr><tr><td>emi</td><td>Probability</td></tr><tr><td>emo</td><td>Conditional</td></tr></table>
+<p>Content words do not undergo conjugation to express tense, aspect, or mood.</p>
+<h3>3.5. Negation and Interrogation</h3>
+<ul><li>Negative sentences use the opening marker <code>'e</code>.</li><li>Interrogative sentences use <code>'i</code>.</li><li>Negative interrogative sentences use <code>'ei</code>.</li><li>Interrogative words occupy their corresponding argument positions.</li><li>Interrogative markers are not omitted when interrogative words are used.</li></ul>
+<p><strong>Interrogative Pro-forms</strong></p>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>ewi</td><td>Who</td></tr><tr><td>ewa</td><td>What</td></tr><tr><td>ewo</td><td>Where</td></tr><tr><td>ewe</td><td>When</td></tr><tr><td>ewu</td><td>Why</td></tr><tr><td>ewy</td><td>How</td></tr></table>
+<h3>3.6. Conjunctions</h3>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>esi</td><td>And</td></tr><tr><td>esa</td><td>But</td></tr><tr><td>eso</td><td>Or</td></tr><tr><td>ese</td><td>Because</td></tr><tr><td>esu</td><td>Therefore</td></tr><tr><td>esy</td><td>If</td></tr><tr><td>eṣi</td><td>Although</td></tr><tr><td>eṣa</td><td>In order to</td></tr></table>
+<h3>3.7. Pronouns and Pro-forms</h3>
+<p>Pronouns and pro-forms replace or refer to other sentence elements.</p>
+<p><strong>Personal Pronouns</strong></p>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>ejo</td><td>I / Me</td></tr><tr><td>etu</td><td>You</td></tr><tr><td>elo</td><td>He / Him</td></tr><tr><td>ela</td><td>She / Her</td></tr><tr><td>eça</td><td>It</td></tr><tr><td>eno</td><td>We / Us</td></tr><tr><td>evu</td><td>They / Them</td></tr></table>
+<p><strong>Demonstrative Pro-forms</strong></p>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>eki</td><td>This</td></tr><tr><td>eka</td><td>That</td></tr><tr><td>eku</td><td>These</td></tr><tr><td>eke</td><td>Those</td></tr></table>
+<h3>3.8. Prepositions</h3>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>eba</td><td>From</td></tr><tr><td>ebe</td><td>To</td></tr><tr><td>ebi</td><td>With</td></tr><tr><td>ebo</td><td>Without</td></tr><tr><td>ebu</td><td>For</td></tr><tr><td>eca</td><td>By</td></tr><tr><td>ece</td><td>About</td></tr><tr><td>eci</td><td>Between</td></tr><tr><td>eco</td><td>Through</td></tr><tr><td>ecu</td><td>Across</td></tr><tr><td>ecy</td><td>Against</td></tr><tr><td>eðe</td><td>Before</td></tr><tr><td>eði</td><td>After</td></tr><tr><td>eðo</td><td>During</td></tr><tr><td>eðu</td><td>Within</td></tr><tr><td>eðy</td><td>Outside</td></tr></table>
+<h3>3.9. Articles</h3>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>eha</td><td>Definite article</td></tr><tr><td>ehe</td><td>Indefinite singular article</td></tr><tr><td>ehi</td><td>Indefinite plural article</td></tr></table>
+<h3>3.10. Numerical Function Words</h3>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>ena</td><td>Negative number marker</td></tr><tr><td>eni</td><td>Decimal marker</td></tr><tr><td>enu</td><td>Ordinal marker</td></tr></table>
+<h3>3.11. Other Function Words</h3>
+<table><tr><th>Word</th><th>Meaning</th></tr><tr><td>era</td><td>Also</td></tr><tr><td>ere</td><td>Only</td></tr><tr><td>eri</td><td>Even</td></tr><tr><td>ero</td><td>Again</td></tr><tr><td>eru</td><td>Very</td></tr><tr><td>ery</td><td>Almost</td></tr><tr><td>efa</td><td>All</td></tr><tr><td>efe</td><td>Some</td></tr><tr><td>efi</td><td>None</td></tr><tr><td>efo</td><td>Each</td></tr><tr><td>efu</td><td>Every</td></tr></table>
+<h3>3.12. Complex and Compound Sentences</h3>
+<ul><li>Multiple sentences are connected using conjunctions.</li><li>Embedded sentences are enclosed using structural words.</li><li>Embedded sentences retain their own opening and closing markers.</li><li>The word order of main and subordinate sentences remains independently governed by the basic syntax.</li></ul>
+
+<h2>Chapter 4. Word Formation</h2>
+<h3>4.1. Invariance</h3><p>Vocabulary is generally invariable. Case, number, tense, person, and other grammatical distinctions are expressed through function words rather than inflection.</p>
+<h3>4.2. Derivation</h3><p>Words may be derived using prefixes and suffixes. Derived words must retain the initial vowel corresponding to their lexical category.</p>
+<h3>4.3. Compound Words</h3><p>Compound words are formed by connecting multiple words belonging to the same lexical category with the letter <code>i</code>.</p>
+<p class="formula"><strong>Word 1 + i + Word 2</strong></p>
+<p>Multiple words may be connected in the same manner. All components of a compound word must belong to the same lexical category.</p>
+
+<h2>Chapter 5. Orthography</h2>
+<h3>5.1. Basic Spelling</h3><p>The letters and their corresponding IPA values follow the phonological rules established in Chapter 1.</p>
+<h3>5.2. Capitalization</h3><p>Capital letters may be used for proper nouns and other appropriate purposes.</p>
+<h3>5.3. Long Vowels</h3><p>Long vowels are represented using circumflex accents.</p>
+<h3>5.4. Foreign Proper Noun Spelling</h3><p>Foreign proper nouns follow the adoption and transliteration rules established in Section 2.8.</p>
+</article></main>
+<footer><a href="index.html">Home</a> · <a href="dict.html">Dictionary</a></footer>
+</body>
+</html>
