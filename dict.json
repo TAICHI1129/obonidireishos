@@ -468,5 +468,10 @@
     "partOfSpeech": "Numeral word",
     "word": "izer",
     "translation": "zero / x1 is zero (in quantity)"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "a",
+    "translation": "a a"
   }
 ]
