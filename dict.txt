@@ -93,3 +93,5 @@ itre three / x1 is three (in quantity)
 iuno one / x1 is one (in quantity)
 izer zero / x1 is zero (in quantity)
 uaq oh / oops / whoa
+afeliẓ happiness / x1 is happy
+ufeliẓ How happy x1 is!
