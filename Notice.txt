@@ -1,0 +1,3 @@
+Corrected critical errors in this repository and language.
+There is a possibility that some uncorrected errors may remain for a while.
+Additionally, the repository name has been changed to "obonidireishos" and the language name to "Obonidireiṣos".
