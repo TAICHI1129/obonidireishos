@@ -81,3 +81,14 @@ ehi indefinite plural article
 ena negative number marker
 eni decimal marker
 enu ordinal marker
+iuno one / x1 is one (in quantity)
+iduo two / x1 is two (in quantity)
+itre three / x1 is three (in quantity)
+ikâr four / x1 is four (in quantity)
+icin five / x1 is five (in quantity)
+isiþ six / x1 is six (in quantity)
+isep seven / x1 is seven (in quantity)
+ioky eight / x1 is eight (in quantity)
+inin nine / x1 is nine (in quantity)
+idek ten / x1 is ten (in quantity)
+izer zero / x1 is zero (in quantity)
