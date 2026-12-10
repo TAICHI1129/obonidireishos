@@ -2,12 +2,12 @@
   {
     "partOfSpeech": "Content word",
     "word": "aṣos",
-    "translation": "thing"
+    "translation": "thing / x1 is a thing"
   },
   {
     "partOfSpeech": "Content word",
     "word": "abon",
-    "translation": "good"
+    "translation": "good / x1 is good"
   },
   {
     "partOfSpeech": "Content word",
@@ -17,6 +17,21 @@
   {
     "partOfSpeech": "Content word",
     "word": "adireiços",
-    "translation": "language"
+    "translation": "language / x1 is a language"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "afelid",
+    "translation": "felid / x1 is a felid"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "akanid",
+    "translation": "canid / x1 is a canid"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "amanṣ",
+    "translation": "apple / x1 is an apple"
   }
 ]
