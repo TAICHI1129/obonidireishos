@@ -44,3 +44,46 @@ elo third-person animate singular pro-argument (he / she / him / her)
 eṭa third-person inanimate singular pro-argument (it)
 eno first-person plural pro-argument (we / us)
 evu third-person plural pro-argument (they / them)
+eki proximal singular demonstrative pro-argument (this)
+eka distal singular demonstrative pro-argument (that)
+eku proximal plural demonstrative pro-argument (these)
+eke distal plural demonstrative pro-argument (those)
+eba from
+ebe to
+ebi with
+ebo without
+ebu for
+eca by
+ece about
+eci between
+eco through
+ecu across
+ecy against
+eðe before
+eði after
+eðo during
+eðu within
+eðy outside
+efa all
+efe some
+efi none
+efo each
+efu every
+era also
+ere only
+eri even
+ero again
+eru very
+ery almost
+eha definite article
+ehe indefinite singular article
+ehi indefinite plural article
+ena negative number marker
+eni decimal marker
+enu ordinal marker
+eha definite article
+ehe indefinite singular article
+ehi indefinite plural article
+ena negative number marker
+eni decimal marker
+enu ordinal marker
