@@ -18,7 +18,7 @@ eta past tense marker
 ete present tense marker
 eti future tense marker
 eto perfect aspect marker
-etu progressive aspect marker
+eðu progressive aspect marker
 ety habitual aspect marker
 ema ability mood marker
 eme obligation mood marker
@@ -38,9 +38,9 @@ esu therefore
 esy if
 eṣi although
 eṣa in order to
-ejo first-person singular pronoun (I / me)
-etu second-person pronoun (you)
-elo third-person animate singular pronoun (he / she / him / her)
-eṭa third-person inanimate singular pronoun (it)
-eno first-person plural pronoun (we / us)
-evu third-person plural pronoun (they / them)
+ejo first-person singular pro-argument (I / me)
+etu second-person pro-argument (you)
+elo third-person animate singular pro-argument (he / she / him / her)
+eṭa third-person inanimate singular pro-argument (it)
+eno first-person plural pro-argument (we / us)
+evu third-person plural pro-argument (they / them)
