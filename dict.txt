@@ -1,4 +1,7 @@
-aṣos thing
-abon good
+aṣos thing / x1 is a thing
+abon good / x1 is good
 adire produce vocal sounds
-adireiços language
+adireiços language / x1 is a language
+afelid felid / x1 is a felid
+akanid canid / x1 is a canid
+amanṣ apple / x1 is an apple
