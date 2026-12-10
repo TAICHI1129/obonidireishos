@@ -1,11 +1,6 @@
 [
   {
     "partOfSpeech": "Content word",
-    "word": "aṣos",
-    "translation": "thing / x1 is a thing"
-  },
-  {
-    "partOfSpeech": "Content word",
     "word": "abon",
     "translation": "being good / x1 is good"
   },
@@ -26,13 +21,13 @@
   },
   {
     "partOfSpeech": "Content word",
-    "word": "akanid",
-    "translation": "canid / x1 is a canid"
+    "word": "agust",
+    "translation": "perceiving something as substances touch one's tongue / x1 perceives x2 as substances touch x1's tongue"
   },
   {
     "partOfSpeech": "Content word",
-    "word": "amanṣ",
-    "translation": "apple / x1 is an apple"
+    "word": "akanid",
+    "translation": "canid / x1 is a canid"
   },
   {
     "partOfSpeech": "Content word",
@@ -41,28 +36,8 @@
   },
   {
     "partOfSpeech": "Content word",
-    "word": "aver",
-    "translation": "perceiving something as light enters one's eye(s) / x1 perceives x2 as light enters x1's eye(s)"
-  },
-  {
-    "partOfSpeech": "Content word",
-    "word": "asenþ",
-    "translation": "perceiving something as odor molecules enter one's nose / x1 perceives x2 as odor molecules enter x1's nose"
-  },
-  {
-    "partOfSpeech": "Content word",
-    "word": "aude",
-    "translation": "perceiving something as sound waves enter one's ear(s) / x1 perceives x2 as sound waves enter x1's ear(s)"
-  },
-  {
-    "partOfSpeech": "Content word",
-    "word": "agust",
-    "translation": "perceiving something as substances touch one's tongue / x1 perceives x2 as substances touch x1's tongue"
-  },
-  {
-    "partOfSpeech": "Content word",
-    "word": "atoṣ",
-    "translation": "perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin"
+    "word": "amanṣ",
+    "translation": "apple / x1 is an apple"
   },
   {
     "partOfSpeech": "Content word",
@@ -75,179 +50,29 @@
     "translation": "being sexual / x1 is sexual"
   },
   {
-    "partOfSpeech": "Function word",
-    "word": "ein",
-    "translation": "inverts the meaning of the immediately following content word(In the case of content words representing qualities, the quality is reversed. In the case of content words representing actions, an action in the physically opposite direction is indicated. For content words that refer to the names of objects, it denotes 'that which is not it'.)"
+    "partOfSpeech": "Content word",
+    "word": "asenþ",
+    "translation": "perceiving something as odor molecules enter one's nose / x1 perceives x2 as odor molecules enter x1's nose"
   },
   {
-    "partOfSpeech": "Function word",
-    "word": "eta",
-    "translation": "past tense marker"
+    "partOfSpeech": "Content word",
+    "word": "atoṣ",
+    "translation": "perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin"
   },
   {
-    "partOfSpeech": "Function word",
-    "word": "ete",
-    "translation": "present tense marker"
+    "partOfSpeech": "Content word",
+    "word": "aude",
+    "translation": "perceiving something as sound waves enter one's ear(s) / x1 perceives x2 as sound waves enter x1's ear(s)"
   },
   {
-    "partOfSpeech": "Function word",
-    "word": "eti",
-    "translation": "future tense marker"
+    "partOfSpeech": "Content word",
+    "word": "aver",
+    "translation": "perceiving something as light enters one's eye(s) / x1 perceives x2 as light enters x1's eye(s)"
   },
   {
-    "partOfSpeech": "Function word",
-    "word": "eto",
-    "translation": "perfect aspect marker"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eþu",
-    "translation": "progressive aspect marker"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ety",
-    "translation": "habitual aspect marker"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ema",
-    "translation": "ability mood marker"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eme",
-    "translation": "obligation mood marker"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "emi",
-    "translation": "probability mood marker"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "emo",
-    "translation": "conditional mood marker"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ewi",
-    "translation": "who"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ewa",
-    "translation": "what"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ewo",
-    "translation": "where"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ewe",
-    "translation": "when"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ewu",
-    "translation": "why"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ewy",
-    "translation": "how"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "esi",
-    "translation": "and"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "esa",
-    "translation": "but"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eso",
-    "translation": "or"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ese",
-    "translation": "because"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "esu",
-    "translation": "therefore"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "esy",
-    "translation": "if"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eṣi",
-    "translation": "although"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eṣa",
-    "translation": "in order to"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "ejo",
-    "translation": "first-person singular pro-argument (I / me)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "etu",
-    "translation": "second-person pro-argument (you)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "elo",
-    "translation": "third-person animate singular pro-argument (he / she / him / her)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eṭa",
-    "translation": "third-person inanimate singular pro-argument (it)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eno",
-    "translation": "first-person plural pro-argument (we / us)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "evu",
-    "translation": "third-person plural pro-argument (they / them)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eki",
-    "translation": "proximal singular demonstrative pro-argument (this)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eka",
-    "translation": "distal singular demonstrative pro-argument (that)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eku",
-    "translation": "proximal plural demonstrative pro-argument (these)"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eke",
-    "translation": "distal plural demonstrative pro-argument (those)"
+    "partOfSpeech": "Content word",
+    "word": "aṣos",
+    "translation": "thing / x1 is a thing"
   },
   {
     "partOfSpeech": "Function word",
@@ -306,31 +131,6 @@
   },
   {
     "partOfSpeech": "Function word",
-    "word": "eðe",
-    "translation": "before"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eði",
-    "translation": "after"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eðo",
-    "translation": "during"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eðu",
-    "translation": "within"
-  },
-  {
-    "partOfSpeech": "Function word",
-    "word": "eðy",
-    "translation": "outside"
-  },
-  {
-    "partOfSpeech": "Function word",
     "word": "efa",
     "translation": "all"
   },
@@ -353,6 +153,96 @@
     "partOfSpeech": "Function word",
     "word": "efu",
     "translation": "every"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eha",
+    "translation": "definite article"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ehe",
+    "translation": "indefinite singular article"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ehi",
+    "translation": "indefinite plural article"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ein",
+    "translation": "inverts the meaning of the immediately following content word(In the case of content words representing qualities, the quality is reversed. In the case of content words representing actions, an action in the physically opposite direction is indicated. For content words that refer to the names of objects, it denotes 'that which is not it'.)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ejo",
+    "translation": "first-person singular pro-argument (I / me)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eka",
+    "translation": "distal singular demonstrative pro-argument (that)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eke",
+    "translation": "distal plural demonstrative pro-argument (those)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eki",
+    "translation": "proximal singular demonstrative pro-argument (this)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eku",
+    "translation": "proximal plural demonstrative pro-argument (these)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "elo",
+    "translation": "third-person animate singular pro-argument (he / she / him / her)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ema",
+    "translation": "ability mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eme",
+    "translation": "obligation mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "emi",
+    "translation": "probability mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "emo",
+    "translation": "conditional mood marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ena",
+    "translation": "negative number marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eni",
+    "translation": "decimal marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eno",
+    "translation": "first-person plural pro-argument (we / us)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "enu",
+    "translation": "ordinal marker"
   },
   {
     "partOfSpeech": "Function word",
@@ -386,53 +276,143 @@
   },
   {
     "partOfSpeech": "Function word",
-    "word": "eha",
-    "translation": "definite article"
+    "word": "esa",
+    "translation": "but"
   },
   {
     "partOfSpeech": "Function word",
-    "word": "ehe",
-    "translation": "indefinite singular article"
+    "word": "ese",
+    "translation": "because"
   },
   {
     "partOfSpeech": "Function word",
-    "word": "ehi",
-    "translation": "indefinite plural article"
+    "word": "esi",
+    "translation": "and"
   },
   {
     "partOfSpeech": "Function word",
-    "word": "ena",
-    "translation": "negative number marker"
+    "word": "eso",
+    "translation": "or"
   },
   {
     "partOfSpeech": "Function word",
-    "word": "eni",
-    "translation": "decimal marker"
+    "word": "esu",
+    "translation": "therefore"
   },
   {
     "partOfSpeech": "Function word",
-    "word": "enu",
-    "translation": "ordinal marker"
+    "word": "esy",
+    "translation": "if"
   },
   {
-    "partOfSpeech": "Numeral word",
-    "word": "iuno",
-    "translation": "one / x1 is one (in quantity)"
+    "partOfSpeech": "Function word",
+    "word": "eta",
+    "translation": "past tense marker"
   },
   {
-    "partOfSpeech": "Numeral word",
-    "word": "iduo",
-    "translation": "two / x1 is two (in quantity)"
+    "partOfSpeech": "Function word",
+    "word": "ete",
+    "translation": "present tense marker"
   },
   {
-    "partOfSpeech": "Numeral word",
-    "word": "itre",
-    "translation": "three / x1 is three (in quantity)"
+    "partOfSpeech": "Function word",
+    "word": "eti",
+    "translation": "future tense marker"
   },
   {
-    "partOfSpeech": "Numeral word",
-    "word": "ikâr",
-    "translation": "four / x1 is four (in quantity)"
+    "partOfSpeech": "Function word",
+    "word": "eto",
+    "translation": "perfect aspect marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "etu",
+    "translation": "second-person pro-argument (you)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ety",
+    "translation": "habitual aspect marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "evu",
+    "translation": "third-person plural pro-argument (they / them)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewa",
+    "translation": "what"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewe",
+    "translation": "when"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewi",
+    "translation": "who"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewo",
+    "translation": "where"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewu",
+    "translation": "why"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ewy",
+    "translation": "how"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eṣa",
+    "translation": "in order to"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eṣi",
+    "translation": "although"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eṭa",
+    "translation": "third-person inanimate singular pro-argument (it)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eþu",
+    "translation": "progressive aspect marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðe",
+    "translation": "before"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eði",
+    "translation": "after"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðo",
+    "translation": "during"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðu",
+    "translation": "within"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðy",
+    "translation": "outside"
   },
   {
     "partOfSpeech": "Numeral word",
@@ -441,18 +421,18 @@
   },
   {
     "partOfSpeech": "Numeral word",
-    "word": "isiþ",
-    "translation": "six / x1 is six (in quantity)"
+    "word": "idek",
+    "translation": "ten / x1 is ten (in quantity)"
   },
   {
     "partOfSpeech": "Numeral word",
-    "word": "isep",
-    "translation": "seven / x1 is seven (in quantity)"
+    "word": "iduo",
+    "translation": "two / x1 is two (in quantity)"
   },
   {
     "partOfSpeech": "Numeral word",
-    "word": "ioky",
-    "translation": "eight / x1 is eight (in quantity)"
+    "word": "ikâr",
+    "translation": "four / x1 is four (in quantity)"
   },
   {
     "partOfSpeech": "Numeral word",
@@ -461,8 +441,28 @@
   },
   {
     "partOfSpeech": "Numeral word",
-    "word": "idek",
-    "translation": "ten / x1 is ten (in quantity)"
+    "word": "ioky",
+    "translation": "eight / x1 is eight (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "isep",
+    "translation": "seven / x1 is seven (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "isiþ",
+    "translation": "six / x1 is six (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "itre",
+    "translation": "three / x1 is three (in quantity)"
+  },
+  {
+    "partOfSpeech": "Numeral word",
+    "word": "iuno",
+    "translation": "one / x1 is one (in quantity)"
   },
   {
     "partOfSpeech": "Numeral word",

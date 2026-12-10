@@ -1,53 +1,18 @@
-aṣos thing / x1 is a thing
 abon being good / x1 is good
 adire producing vocal sounds / x1 produces vocal sounds
 adireiṣos language / x1 is a language
 afelid felid / x1 is a felid
-akanid canid / x1 is a canid
-amanṣ apple / x1 is an apple
-amange eating / x1 eats x2
-aver perceiving something as light enters one's eye(s) / x1 perceives x2 as light enters x1's eye(s)
-asenþ perceiving something as odor molecules enter one's nose / x1 perceives x2 as odor molecules enter x1's nose
-aude perceiving something as sound waves enter one's ear(s) / x1 perceives x2 as sound waves enter x1's ear(s)
 agust perceiving something as substances touch one's tongue / x1 perceives x2 as substances touch x1's tongue
-atoṣ perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin
+akanid canid / x1 is a canid
+amange eating / x1 eats x2
+amanṣ apple / x1 is an apple
 apêrṣ perceiving something / x1 perceives x2
 aseks being sexual / x1 is sexual
-ein inverts the meaning of the immediately following content word(In the case of content words representing qualities, the quality is reversed. In the case of content words representing actions, an action in the physically opposite direction is indicated. For content words that refer to the names of objects, it denotes 'that which is not it'.)
-eta past tense marker
-ete present tense marker
-eti future tense marker
-eto perfect aspect marker
-eþu progressive aspect marker
-ety habitual aspect marker
-ema ability mood marker
-eme obligation mood marker
-emi probability mood marker
-emo conditional mood marker
-ewi who
-ewa what
-ewo where
-ewe when
-ewu why
-ewy how
-esi and
-esa but
-eso or
-ese because
-esu therefore
-esy if
-eṣi although
-eṣa in order to
-ejo first-person singular pro-argument (I / me)
-etu second-person pro-argument (you)
-elo third-person animate singular pro-argument (he / she / him / her)
-eṭa third-person inanimate singular pro-argument (it)
-eno first-person plural pro-argument (we / us)
-evu third-person plural pro-argument (they / them)
-eki proximal singular demonstrative pro-argument (this)
-eka distal singular demonstrative pro-argument (that)
-eku proximal plural demonstrative pro-argument (these)
-eke distal plural demonstrative pro-argument (those)
+asenþ perceiving something as odor molecules enter one's nose / x1 perceives x2 as odor molecules enter x1's nose
+atoṣ perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin
+aude perceiving something as sound waves enter one's ear(s) / x1 perceives x2 as sound waves enter x1's ear(s)
+aver perceiving something as light enters one's eye(s) / x1 perceives x2 as light enters x1's eye(s)
+aṣos thing / x1 is a thing
 eba from
 ebe to
 ebi with
@@ -59,36 +24,71 @@ eci between
 eco through
 ecu across
 ecy against
-eðe before
-eði after
-eðo during
-eðu within
-eðy outside
 efa all
 efe some
 efi none
 efo each
 efu every
+eha definite article
+ehe indefinite singular article
+ehi indefinite plural article
+ein inverts the meaning of the immediately following content word(In the case of content words representing qualities, the quality is reversed. In the case of content words representing actions, an action in the physically opposite direction is indicated. For content words that refer to the names of objects, it denotes 'that which is not it'.)
+ejo first-person singular pro-argument (I / me)
+eka distal singular demonstrative pro-argument (that)
+eke distal plural demonstrative pro-argument (those)
+eki proximal singular demonstrative pro-argument (this)
+eku proximal plural demonstrative pro-argument (these)
+elo third-person animate singular pro-argument (he / she / him / her)
+ema ability mood marker
+eme obligation mood marker
+emi probability mood marker
+emo conditional mood marker
+ena negative number marker
+eni decimal marker
+eno first-person plural pro-argument (we / us)
+enu ordinal marker
 era also
 ere only
 eri even
 ero again
 eru very
 ery almost
-eha definite article
-ehe indefinite singular article
-ehi indefinite plural article
-ena negative number marker
-eni decimal marker
-enu ordinal marker
-iuno one / x1 is one (in quantity)
-iduo two / x1 is two (in quantity)
-itre three / x1 is three (in quantity)
-ikâr four / x1 is four (in quantity)
+esa but
+ese because
+esi and
+eso or
+esu therefore
+esy if
+eta past tense marker
+ete present tense marker
+eti future tense marker
+eto perfect aspect marker
+etu second-person pro-argument (you)
+ety habitual aspect marker
+evu third-person plural pro-argument (they / them)
+ewa what
+ewe when
+ewi who
+ewo where
+ewu why
+ewy how
+eṣa in order to
+eṣi although
+eṭa third-person inanimate singular pro-argument (it)
+eþu progressive aspect marker
+eðe before
+eði after
+eðo during
+eðu within
+eðy outside
 icin five / x1 is five (in quantity)
-isiþ six / x1 is six (in quantity)
-isep seven / x1 is seven (in quantity)
-ioky eight / x1 is eight (in quantity)
-inin nine / x1 is nine (in quantity)
 idek ten / x1 is ten (in quantity)
+iduo two / x1 is two (in quantity)
+ikâr four / x1 is four (in quantity)
+inin nine / x1 is nine (in quantity)
+ioky eight / x1 is eight (in quantity)
+isep seven / x1 is seven (in quantity)
+isiþ six / x1 is six (in quantity)
+itre three / x1 is three (in quantity)
+iuno one / x1 is one (in quantity)
 izer zero / x1 is zero (in quantity)
