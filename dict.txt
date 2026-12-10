@@ -1,7 +1,13 @@
 aṣos thing / x1 is a thing
 abon good / x1 is good
-adire produce vocal sounds
-adireiços language / x1 is a language
+adire producing vocal sounds / x1 produces vocal sounds
+adireiṣos language / x1 is a language
 afelid felid / x1 is a felid
 akanid canid / x1 is a canid
 amanṣ apple / x1 is an apple
+amange eating / x1 eats x2
+aver perceiving something as light enters one's eye(s) / x1 perceives x2 as light enters x1's eye(s)
+asenþ perceiving something as odor molecules enter one's nose / x1 perceives x2 as odor molecules enter x1's nose
+aude perceiving something as sound waves enter one's ear(s) / x1 perceives x2 as sound waves enter x1's ear(s)
+agust perceiving something as substances touch one's tongue / x1 perceives x2 as substances touch x1's tongue
+atoṣ perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin
