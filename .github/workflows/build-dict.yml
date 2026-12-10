@@ -20,15 +20,15 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Generate dict.json
+      - name: Sort dict.txt and generate dict.json
         run: python scripts/build_dict.py
 
       - name: Commit generated dictionary
         run: |
-          if ! git diff --quiet -- dict.json; then
+          if ! git diff --quiet -- dict.txt dict.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add dict.json
-            git commit -m "Build dictionary"
+            git add dict.txt dict.json
+            git commit -m "Sort and build dictionary"
             git push
           fi
