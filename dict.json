@@ -12,11 +12,11 @@
   {
     "partOfSpeech": "Content word",
     "word": "adire",
-    "translation": "produce vocal sounds"
+    "translation": "producing vocal sounds / x1 produces vocal sounds"
   },
   {
     "partOfSpeech": "Content word",
-    "word": "adireiços",
+    "word": "adireiṣos",
     "translation": "language / x1 is a language"
   },
   {
@@ -33,5 +33,35 @@
     "partOfSpeech": "Content word",
     "word": "amanṣ",
     "translation": "apple / x1 is an apple"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "amange",
+    "translation": "eating / x1 eats x2"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "aver",
+    "translation": "perceiving something as light enters one's eye(s) / x1 perceives x2 as light enters x1's eye(s)"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "asenþ",
+    "translation": "perceiving something as odor molecules enter one's nose / x1 perceives x2 as odor molecules enter x1's nose"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "aude",
+    "translation": "perceiving something as sound waves enter one's ear(s) / x1 perceives x2 as sound waves enter x1's ear(s)"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "agust",
+    "translation": "perceiving something as substances touch one's tongue / x1 perceives x2 as substances touch x1's tongue"
+  },
+  {
+    "partOfSpeech": "Content word",
+    "word": "atoṣ",
+    "translation": "perceiving something as an object touches one's skin / x1 perceives x2 as an object touches x1's skin"
   }
 ]
