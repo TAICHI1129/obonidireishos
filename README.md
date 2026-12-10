@@ -1,6 +1,6 @@
-# Abonaiadireiços
+# Obonidireiṣos
 
-Official website and language resources for **Abonaiadireiços**, known in English as the **Abonaiadireishos language**.
+Official website and language resources for **Obonidireiṣos**, known in English as the **Obonidireishos language**.
 
 ## Website
 
