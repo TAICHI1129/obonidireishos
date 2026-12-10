@@ -2,6 +2,7 @@ abon being good / x1 is good
 adire producing vocal sounds / x1 produces vocal sounds
 adireiṣos language / x1 is a language
 afelid felid / x1 is a felid
+afeliẓ happiness / x1 is happy
 agust perceiving something as substances touch one's tongue / x1 perceives x2 as substances touch x1's tongue
 akanid canid / x1 is a canid
 amange eating / x1 eats x2
@@ -93,5 +94,4 @@ itre three / x1 is three (in quantity)
 iuno one / x1 is one (in quantity)
 izer zero / x1 is zero (in quantity)
 uaq oh / oops / whoa
-afeliẓ happiness / x1 is happy
 ufeliẓ How happy x1 is!
