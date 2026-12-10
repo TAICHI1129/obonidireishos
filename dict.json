@@ -228,5 +228,160 @@
     "partOfSpeech": "Function word",
     "word": "evu",
     "translation": "third-person plural pro-argument (they / them)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eki",
+    "translation": "proximal singular demonstrative pro-argument (this)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eka",
+    "translation": "distal singular demonstrative pro-argument (that)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eku",
+    "translation": "proximal plural demonstrative pro-argument (these)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eke",
+    "translation": "distal plural demonstrative pro-argument (those)"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eba",
+    "translation": "from"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ebe",
+    "translation": "to"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ebi",
+    "translation": "with"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ebo",
+    "translation": "without"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ebu",
+    "translation": "for"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eca",
+    "translation": "by"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ece",
+    "translation": "about"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eci",
+    "translation": "between"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eco",
+    "translation": "through"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ecu",
+    "translation": "across"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ecy",
+    "translation": "against"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðe",
+    "translation": "before"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eði",
+    "translation": "after"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðo",
+    "translation": "during"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðu",
+    "translation": "within"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eðy",
+    "translation": "outside"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "efa",
+    "translation": "all"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "efe",
+    "translation": "some"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "efi",
+    "translation": "none"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "efo",
+    "translation": "each"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "efu",
+    "translation": "every"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "era",
+    "translation": "also"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ere",
+    "translation": "only"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eri",
+    "translation": "even"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ero",
+    "translation": "again"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eru",
+    "translation": "very"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ery",
+    "translation": "almost"
   }
 ]
