@@ -383,5 +383,35 @@
     "partOfSpeech": "Function word",
     "word": "ery",
     "translation": "almost"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eha",
+    "translation": "definite article"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ehe",
+    "translation": "indefinite singular article"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ehi",
+    "translation": "indefinite plural article"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "ena",
+    "translation": "negative number marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "eni",
+    "translation": "decimal marker"
+  },
+  {
+    "partOfSpeech": "Function word",
+    "word": "enu",
+    "translation": "ordinal marker"
   }
 ]
