@@ -1,4 +1,4 @@
-# Abondireços
+# Abonaiadireiços
 
 Official website and language resources for **Abondireços**, known in English as the **Abondireshos language**.
 
